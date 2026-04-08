@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Env files
+.env
+
+# Service account (VERY IMPORTANT)
+service_account.json
+
+# OS
+.DS_Store
